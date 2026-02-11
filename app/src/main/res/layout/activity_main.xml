@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/onyx_black"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="30dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ONYX"
+        android:textColor="@color/onyx_gold"
+        android:textSize="50sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.1"
+        android:layout_marginBottom="60dp"/>
+
+    <EditText
+        android:id="@+id/emailBox"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@color/onyx_input"
+        android:hint="Email"
+        android:textColorHint="@color/onyx_hint"
+        android:textColor="@color/white"
+        android:inputType="textEmailAddress"
+        android:paddingStart="20dp"
+        android:layout_marginBottom="20dp"/>
+
+    <EditText
+        android:id="@+id/passwordBox"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@color/onyx_input"
+        android:hint="Mot de Passe"
+        android:textColorHint="@color/onyx_hint"
+        android:textColor="@color/white"
+        android:inputType="textPassword"
+        android:paddingStart="20dp"
+        android:layout_marginBottom="40dp"/>
+
+    <Button
+        android:id="@+id/btnEnter"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:text="INITIALISER"
+        android:backgroundTint="@color/onyx_gold"
+        android:textColor="@color/black"
+        android:textSize="18sp"
+        android:textStyle="bold"/>
+
+</LinearLayout>

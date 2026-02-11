@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/onyx_black"
+    android:gravity="center"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="PROFIL AMÉLIE"
+        android:textColor="@color/white"
+        android:textSize="24sp"
+        android:layout_marginBottom="30dp"/>
+
+    <Button
+        android:id="@+id/btnLogoutSlave"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SE DÉCONNECTER"
+        android:backgroundTint="#B00020"
+        android:textColor="@color/white"/>
+
+</LinearLayout>

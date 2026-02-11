@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Thème Normal (Chic-Transgressif) -->
+    <color name="onyx_black">#121212</color>
+    <color name="onyx_gold">#D4AF37</color>
+    <color name="onyx_white">#F5F5F5</color>
+    <color name="onyx_grey">#333333</color>
+    <color name="onyx_grey_light">#1E1E1E</color>
+    
+    <!-- Couleurs ajoutées pour corriger la compilation -->
+    <color name="onyx_input">#1E1E1E</color>
+    <color name="onyx_hint">#888888</color>
+
+    <!-- Thème Puni (Mode Dégradé) -->
+    <color name="punish_red_dark">#150000</color>
+    <color name="punish_red">#B00020</color>
+    <color name="punish_red_bright">#FF0000</color>
+    <color name="onyx_punish">#B00020</color>
+
+    <!-- Thème Code Blanc (Sécurité) -->
+    <color name="safety_white">#FFFFFF</color>
+    <color name="safety_green">#4CAF50</color>
+    <color name="safety_blue">#2196F3</color>
+    <color name="onyx_safe">#4CAF50</color>
+
+    <!-- Standards Android -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+</resources>

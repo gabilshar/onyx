@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "793617477701",
+    "project_id": "onyx-d6ba7",
+    "storage_bucket": "onyx-d6ba7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:793617477701:android:c1902128c3014d2931f32c",
+        "android_client_info": {
+          "package_name": "com.arnaud.onyx"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAHC9B15oaDVR_2H4u_BufC-CdLhdtIPY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

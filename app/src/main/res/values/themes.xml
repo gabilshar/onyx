@@ -1,0 +1,34 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Onyx" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/onyx_black</item>
+        <item name="colorPrimary">@color/onyx_gold</item>
+        <item name="colorOnPrimary">@color/onyx_black</item>
+        <item name="android:statusBarColor">@color/onyx_black</item>
+        <item name="android:navigationBarColor">@color/onyx_black</item>
+    </style>
+
+    <style name="Theme.Onyx" parent="Base.Theme.Onyx" />
+
+    <!-- Thème Mode Dégradé (Puni) -->
+    <style name="Theme.Onyx.Punished" parent="Base.Theme.Onyx">
+        <item name="android:windowBackground">@color/punish_red_dark</item>
+        <item name="colorPrimary">@color/punish_red</item>
+        <item name="android:statusBarColor">@color/punish_red_dark</item>
+        <item name="android:navigationBarColor">@color/punish_red_dark</item>
+    </style>
+
+    <!-- Thème Code Blanc (Sécurité) -->
+    <style name="Theme.Onyx.Safety" parent="Base.Theme.Onyx">
+        <item name="android:windowBackground">@color/safety_white</item>
+        <item name="colorPrimary">@color/safety_green</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:statusBarColor">@color/safety_white</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/safety_white</item>
+    </style>
+
+    <style name="CircleImage" parent="">
+        <item name="cornerSize">50%</item>
+    </style>
+</resources>

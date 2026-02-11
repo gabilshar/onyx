@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/onyx_black"
+    android:orientation="vertical">
+
+    <!-- HEADER STATUS (LE MONITORING) -->
+    <LinearLayout
+        android:id="@+id/punishmentStatusHeader"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/onyx_grey_light"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/textCurrentStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="STATUT : NORMAL"
+            android:textColor="@color/safety_green"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/textLastSanction"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Dernière sanction il y a 3 jours"
+            android:textColor="@color/onyx_grey"
+            android:textSize="12sp" />
+
+        <LinearLayout
+            android:id="@+id/layoutActivePunishment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/textActivePunishmentName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SANCTION : COIN"
+                android:textColor="@color/punish_red"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/textPunishmentTimer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Reste 24 min"
+                android:textColor="@color/white"
+                android:textSize="14sp" />
+
+            <Button
+                android:id="@+id/btnLiftSanction"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:backgroundTint="@color/punish_red"
+                android:text="LEVER MAINTENANT"
+                android:textColor="@color/white" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- ARSENAL (LE CATALOGUE DE LA PEUR) -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:text="ARSENAL"
+        android:textColor="@color/onyx_gold"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.1"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerArsenal"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingHorizontal="12dp" />
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabAddPunishment"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end|bottom"
+        android:layout_margin="24dp"
+        android:src="@drawable/ic_tasks"
+        app:backgroundTint="@color/onyx_gold"
+        app:tint="@color/onyx_black" />
+
+</LinearLayout>

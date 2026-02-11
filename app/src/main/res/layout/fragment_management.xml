@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/onyx_black">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="GESTION DU SUJET"
+            android:textColor="@color/onyx_gold"
+            android:textSize="12sp"
+            android:letterSpacing="0.1"
+            android:textStyle="bold" />
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            app:cardBackgroundColor="@color/onyx_grey_light"
+            app:cardCornerRadius="12dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Phase de Progression"
+                    android:textColor="@color/onyx_grey" />
+
+                <Spinner
+                    android:id="@+id/spinnerPhase"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:backgroundTint="@color/onyx_gold" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginVertical="20dp"
+                    android:background="@color/onyx_grey" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Ajustement Manuel des Points"
+                    android:textColor="@color/onyx_grey" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:orientation="horizontal">
+
+                    <EditText
+                        android:id="@+id/editPointsManual"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:hint="Valeur (ex: -100)"
+                        android:inputType="numberSigned"
+                        android:textColor="@color/white"
+                        android:textColorHint="@color/onyx_grey" />
+
+                    <Button
+                        android:id="@+id/btnApplyPoints"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:backgroundTint="@color/onyx_gold"
+                        android:text="APPLIQUER"
+                        android:textColor="@color/onyx_black" />
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:text="ÉDITEURS"
+            android:textColor="@color/onyx_gold"
+            android:textSize="12sp"
+            android:letterSpacing="0.1"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnManageTasks"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="@color/onyx_grey_light"
+            android:gravity="start|center_vertical"
+            android:paddingStart="20dp"
+            android:text="📝 Gérer les Tâches"
+            android:textColor="@color/white" />
+
+        <Button
+            android:id="@+id/btnManageShop"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="@color/onyx_grey_light"
+            android:gravity="start|center_vertical"
+            android:paddingStart="20dp"
+            android:text="🎁 Gérer le Magasin"
+            android:textColor="@color/white" />
+
+        <Button
+            android:id="@+id/btnManagePunishments"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="@color/onyx_grey_light"
+            android:gravity="start|center_vertical"
+            android:paddingStart="20dp"
+            android:text="⚖️ Gérer l'Arsenal de Punitions"
+            android:textColor="@color/white" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:text="MAINTENANCE"
+            android:textColor="@color/onyx_gold"
+            android:textSize="12sp"
+            android:letterSpacing="0.1"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnResetSystem"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="#330000"
+            android:text="RÉINITIALISER TOUTES LES DONNÉES"
+            android:textColor="@color/punish_red" />
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

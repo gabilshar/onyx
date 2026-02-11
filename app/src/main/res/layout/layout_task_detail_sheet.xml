@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/onyx_grey_light"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="24dp"
+        android:background="@color/onyx_grey" />
+
+    <TextView
+        android:id="@+id/sheetTaskTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/white"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/sheetTaskDesc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:textColor="@color/onyx_white"
+        android:textSize="14sp" />
+
+    <!-- ZONE DYNAMIQUE DE PREUVE -->
+    <LinearLayout
+        android:id="@+id/layoutProofAction"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:orientation="vertical">
+
+        <EditText
+            android:id="@+id/editProofText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/circle_border_gold"
+            android:hint="Saisir votre rapport..."
+            android:minLines="3"
+            android:padding="12dp"
+            android:textColor="@color/white"
+            android:textColorHint="@color/onyx_grey"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/btnActionProof"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:backgroundTint="@color/onyx_gold"
+            android:text="OUVRIR CAMÉRA"
+            android:textColor="@color/onyx_black"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnSubmitTask"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="@color/onyx_white"
+        android:text="ENVOYER LA PREUVE"
+        android:textColor="@color/onyx_black" />
+
+    <TextView
+        android:id="@+id/btnIncapacity"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="24dp"
+        android:padding="8dp"
+        android:text="Déclarer une incapacité"
+        android:textColor="@color/punish_red"
+        android:textSize="12sp" />
+
+</LinearLayout>

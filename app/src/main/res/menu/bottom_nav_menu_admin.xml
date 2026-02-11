@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_admin_dash"
+        android:icon="@drawable/ic_home"
+        android:title="Dashboard" />
+    <item
+        android:id="@+id/nav_admin_val"
+        android:icon="@drawable/ic_tasks"
+        android:title="Validations" />
+    <item
+        android:id="@+id/nav_admin_agenda"
+        android:icon="@drawable/ic_agenda"
+        android:title="Agenda" />
+    <item
+        android:id="@+id/nav_admin_punishments"
+        android:icon="@drawable/circle_button_punish"
+        android:title="Punitions" />
+    <item
+        android:id="@+id/nav_admin_config"
+        android:icon="@drawable/ic_menu_shop"
+        android:title="Gestion" />
+</menu>

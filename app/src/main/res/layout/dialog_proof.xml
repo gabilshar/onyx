@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#121212">
+
+    <TextView
+        android:id="@+id/proofInstruction"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="INSTRUCTIONS"
+        android:textColor="#D4AF37"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="20dp"/>
+
+    <EditText
+        android:id="@+id/editProofText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Saisissez votre rapport ou motif d'impossibilité..."
+        android:textColor="#FFFFFF"
+        android:textColorHint="#666666"
+        android:backgroundTint="#D4AF37"
+        android:minLines="3"/>
+
+    <Button
+        android:id="@+id/btnCapture"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="OUVRIR CAMÉRA"
+        android:backgroundTint="#D4AF37"
+        android:textColor="#000000"
+        android:visibility="gone"
+        android:layout_marginTop="10dp"/>
+
+    <Button
+        android:id="@+id/btnSubmitProof"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="VALIDER LA TÂCHE"
+        android:backgroundTint="#D4AF37"
+        android:textColor="#000000"
+        android:textStyle="bold"
+        android:layout_marginTop="15dp"/>
+
+    <Button
+        android:id="@+id/btnImpossible"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="IMPOSSIBLE À RÉALISER"
+        android:backgroundTint="#441111"
+        android:textColor="#FF4444"
+        android:layout_marginTop="5dp"
+        style="?android:attr/borderlessButtonStyle"/>
+</LinearLayout>
